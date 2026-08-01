@@ -18,7 +18,7 @@ does not call any marketplace or wallet endpoint.
 | File | Purpose | SHA-256 |
 | --- | --- | --- |
 | `gh_log_parser.py` | CLI, GitHub API client, log analyzer | `E6BBE40922848D611A128EB714444B1AF77491CE1C334A6F8CAB24AB32AF7FE8` |
-| `README.md` | Installation, URL/offline usage, example output | `7AE8322299304002D91FD5EA2978AAB7A22B8D34A293AC21487D37AA32A23E3C` |
+| `README.md` | Installation, URL/offline usage, example output, release check | `DE140CB918A5B5F774C2C3DC9888790A86624C9721F273E61F029F96013FB0BA` |
 | `tests/test_parser.py` | 9 unit tests with mocked API responses | `D39C328479163B636386B62B293C77C4F39A9AF1775613558FDB6ECFAD06B73E` |
 | `sample-failed-job.log` | Offline pytest failure fixture | `56BC00C838735E3A7AC3CB019B4D4ED0338E3E8FCDF95A53670DD5D23060259E` |
 | `sample-output.json` | Expected fixture report | `D4E9C85E46A2EB705EC218D2A9FBEA8EA03DDF27D12DF59DA73539395DD9D566` |
