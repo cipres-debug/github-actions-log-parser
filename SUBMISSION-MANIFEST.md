@@ -50,3 +50,6 @@ python -m pylint gh_log_parser.py --score=y
 
 The package is locally ready. No WorkProtocol claim or delivery has been made;
 those external actions require explicit confirmation for this job ID.
+
+`publish-check.ps1` verifies the clean local repository, required release files,
+branch, and commit. It does not configure a remote, push, claim, or submit.
