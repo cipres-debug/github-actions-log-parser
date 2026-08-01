@@ -51,3 +51,10 @@ python -m py_compile gh_log_parser.py tests/test_parser.py
 The tests mock both the run metadata and log download. They cover URL
 validation, test/build/lint classification, successful runs, API errors, and
 JSON serialization without making network requests.
+
+## Release readiness
+
+This directory is also a standalone Git repository. Run
+`powershell -File publish-check.ps1` to verify the clean branch and required
+release files. The check intentionally does not configure a remote, push to
+GitHub, claim WorkProtocol, or submit a delivery.
