@@ -1,0 +1,11 @@
+{
+  "error_message": "1 failed, 12 passed",
+  "failing_step": "Run pytest",
+  "failure_type": "test",
+  "job_name": "unit tests",
+  "stack_trace": "Traceback (most recent call last):\nFile \"tests/test_api.py\", line 42, in test_auth\nassert response.status_code == 200\nAssertionError: token expired",
+  "steps_seen": [
+    "Run pytest"
+  ],
+  "suggested_fix_category": "test-failure"
+}

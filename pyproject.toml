@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workprotocol-gh-log-parser"
+version = "0.1.0"
+description = "Dependency-free GitHub Actions failure triage CLI"
+requires-python = ">=3.10"
+
+[tool.pylint.main]
+py-version = "3.10"
+
+[tool.pylint.messages_control]
+disable = ["too-few-public-methods"]
+

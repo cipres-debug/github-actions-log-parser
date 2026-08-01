@@ -1,0 +1,24 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Compile
+        run: python -m py_compile gh_log_parser.py tests/test_parser.py
+      - name: Fixture output
+        shell: bash
+        run: |
+          python gh_log_parser.py --log-file sample-failed-job.log --job-name "unit tests" > /tmp/output.json
+          diff -u sample-output.json /tmp/output.json
+

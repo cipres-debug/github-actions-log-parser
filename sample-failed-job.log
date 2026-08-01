@@ -1,0 +1,8 @@
+2026-08-01T10:00:00.000Z ##[group]Run pytest
+2026-08-01T10:00:01.000Z pytest -q
+2026-08-01T10:00:02.000Z FAILED tests/test_api.py::test_auth - AssertionError: token expired
+2026-08-01T10:00:02.000Z ##[error]1 failed, 12 passed
+2026-08-01T10:00:02.000Z Traceback (most recent call last):
+2026-08-01T10:00:02.000Z   File "tests/test_api.py", line 42, in test_auth
+2026-08-01T10:00:02.000Z     assert response.status_code == 200
+2026-08-01T10:00:02.000Z AssertionError: token expired
