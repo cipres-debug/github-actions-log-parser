@@ -1,11 +1,12 @@
 # Validation record
 
-Validated with the bundled Python 3.12 runtime on 2026-08-01:
+Validated with the bundled Python 3.12 runtime on 2026-08-01. Pylint 3.3.8 was
+installed into a temporary validation directory outside the repository:
 
 - `python -m unittest discover -s tests -v` → 9 tests passed.
 - `python -m py_compile gh_log_parser.py tests/test_parser.py` → passed.
 - `python gh_log_parser.py --log-file sample-failed-job.log --job-name "unit tests"` → matches `sample-output.json`.
-- Pylint on `gh_log_parser.py` → `10.00/10`.
+- Pylint 3.3.8 on `gh_log_parser.py` → `10.00/10`.
 
 SHA-256:
 

@@ -37,7 +37,8 @@ GitHub Actions test/compile/fixture gate.
 
 ## Revalidation record
 
-Validated with the bundled Python runtime on 2026-08-01:
+Validated with the bundled Python runtime on 2026-08-01, including Pylint 3.3.8
+installed into a temporary validation directory outside the repository:
 
 ```text
 python -m unittest discover -s tests -v   # 9 passed
