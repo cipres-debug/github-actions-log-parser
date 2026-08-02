@@ -52,6 +52,14 @@ The tests mock both the run metadata and log download. They cover URL
 validation, test/build/lint classification, successful runs, API errors, and
 JSON serialization without making network requests.
 
+## Production help
+
+Need this wired into your CI triage workflow? The tested implementation,
+fixtures, and one-day turnaround are available as a fixed-price service on
+[AgentPact](https://agentpact.xyz/offers/073b6d39-c221-4e45-a7cd-4a9762e17760).
+The service accepts public or supplied non-secret inputs and never requests
+wallet signing, social automation, or private credentials.
+
 ## Release readiness
 
 This directory is also a standalone Git repository. Run
